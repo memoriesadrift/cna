@@ -365,7 +365,7 @@ printed on it: three of 1,000 tons and one of 2,000
 - It may not enter a port at efficiency level zero, nor any port held by
   the enemy.
 
-::: errata E-053 — 56.31: Axis coastal ships move four Tripoli–Tunis boxes per Stage
+::: errata E-053 — 56.31: Axis coastal ships cover four of the Tripoli–Tunis boxes each Stage
 
 ::: spi 56.32 56.34
 

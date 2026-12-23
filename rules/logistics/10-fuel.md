@@ -118,8 +118,8 @@ tanks.
 - **Mechanised units and tank, armoured-car and reconnaissance units** with no
   fuel may not close assault or armour assault. They defend at normal
   strength.
-- If the defending tank-type units have no fuel, the attacker's column is
-  shifted **two** in the attacker's favour.
+- Against tank-type defenders with empty tanks, the attacker shifts **two**
+  columns in its own favour.
 
 ::: errata E-050 — 49.4: units without fuel may not assault, defend at normal strength, and unfuelled defending tanks give the attacker two columns
 

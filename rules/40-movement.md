@@ -369,7 +369,7 @@ strung along the road in consecutive hexes from that box (5, 5, 3 …).
 Reinforcements and replacements landing in Tunis or Tripoli may move out of
 that box in the Operations Stage they arrive.
 
-::: errata E-040 — 8.86: reinforcements and replacements arriving in Tunis or Tripoli may move from the box in their arrival stage
+::: errata E-040 — 8.86: units newly landed at Tunis or Tripoli are free to leave that box at once
 
 The boxes and in-transit boxes have no
 stacking limit and unlimited water; the region boxes also count as unlimited

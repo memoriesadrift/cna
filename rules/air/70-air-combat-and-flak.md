@@ -313,7 +313,7 @@ twelve, so 24–35 aircraft shift one column and 36–47 two. The Flak Adjustmen
 Chart (bands of 24 non-fighter aircraft over the hex) is wrong and is not
 used (R-192).
 
-::: errata E-036 — 46.4: the Flak Adjustment Chart is wrong; the notes under the results table give the density shift
+::: errata E-036 — 46.4: the Flak Adjustment Chart is in error, and the notes under the results table give the density shift
 
 ::: ruling R-192 — the flak density shift follows the results table's notes, not the Flak Adjustment Chart
 

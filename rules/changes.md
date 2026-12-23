@@ -21,7 +21,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 - **E-031** — 8.37: footnote 4 (Alexandria and Cairo are level-three fortifications) belongs to Major City, not Swamp; a track does not cost 1 CP — it halves the hex terrain's cost, as footnote 8 says
 - **E-041** — 8.73: units travelling by rail earn no reorganisation points that stage
-- **E-040** — 8.86: reinforcements and replacements arriving in Tunis or Tripoli may move from the box in their arrival stage
+- **E-040** — 8.86: units newly landed at Tunis or Tripoli are free to leave that box at once
 - [R-004](../rulings/R-004.md) — a formation mixing foot and vehicle elements pays the dearer terrain cost and obeys both sets of prohibitions
 - [R-117](../rulings/R-117.md) — a swamp hex entered along a constructed railroad costs the road rate
 - [R-002](../rulings/R-002.md) — road and track stubs that run into a hex without leading anywhere are ignored
@@ -186,7 +186,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Air Game — air combat and flak](./air/70-air-combat-and-flak.md)
 
-- **E-036** — 46.4: the Flak Adjustment Chart is wrong; the notes under the results table give the density shift
+- **E-036** — 46.4: the Flak Adjustment Chart is in error, and the notes under the results table give the density shift
 - [R-174](../rulings/R-174.md) — refit and repair costs with the Air Game and abstract logistics
 - [R-192](../rulings/R-192.md) — the flak density shift follows the results table's notes, not the Flak Adjustment Chart
 
@@ -260,7 +260,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 - **E-051** — 55.3: in Game-Turns at convoy level G, tonnage over the ports' usual limit may come in at Tripoli
 - **E-054** — 56.29: an optional rule for rerouting the convoy level letters
 - **E-052** — 56.25: arriving tonnage may be allocated to any Operations Stage of the turn unless already designated elsewhere
-- **E-053** — 56.31: Axis coastal ships move four Tripoli–Tunis boxes per Stage
+- **E-053** — 56.31: Axis coastal ships cover four of the Tripoli–Tunis boxes each Stage
 - [R-081](../rulings/R-081.md) — a port is major if the chart gives it an incoming stacking-point figure above zero
 - [R-027](../rulings/R-027.md) — Tobruk's maximum level is the chart's 5; the campaigns start it at 2, not the printed 7
 - [R-080](../rulings/R-080.md) — port capacity is per Operations Stage; Strategic Phase arrivals count against the stage they land in
