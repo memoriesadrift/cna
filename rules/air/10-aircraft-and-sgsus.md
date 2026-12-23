@@ -47,6 +47,8 @@ name printed without a mark takes the mark in service at that date
 (Crusader's Beaufighters are Mk. IFs, the March 1941 Wellingtons Mk. Is),
 and The Last Chance's Crete Ju 88s are Ju 88D bombers.
 
+::: errata E-055 — 4.44: Cant Z. 506B range 110; no D for the Bf 109E; the Bf 110 fighter has maneuver 32 by night and 30 by day
+
 ::: spi 34.11 34.12
 
 - **Range**, in hexes: how far the aircraft may fly *out* to its mission

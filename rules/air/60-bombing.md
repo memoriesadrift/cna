@@ -195,6 +195,8 @@ dice in order:
 | Trucks, flak, combat units, Commonwealth fleet | 0–7: truck points, AA points, units pinned or damage points |
 | Axis naval convoy | 0 % to 50 % of the cargo |
 
+::: errata E-056 — 41.5: the barrage-point columns run in pairs up to 19–20, then 21 or more; the flak target is flak destruction
+
 ::: spi 41.52
 
 The Mining Harbor by Plane Table is data too:

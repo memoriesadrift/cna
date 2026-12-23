@@ -150,6 +150,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Air Game — aircraft and squadrons](./air/10-aircraft-and-sgsus.md)
 
+- **E-055** — 4.44: Cant Z. 506B range 110; no D for the Bf 109E; the Bf 110 fighter has maneuver 32 by night and 30 by day
 - **E-039** — 35.23: the Commonwealth squadron to June 1941 holds 12 ready and 4 reserve aircraft
 - [R-169](../rulings/R-169.md) — set-up and schedule aircraft the chart has no row for
 - [R-173](../rulings/R-173.md) — SGSU upkeep with the Air Game and abstract logistics
@@ -179,6 +180,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 - **E-045** — 41.31: the major-city restriction does not apply to fortification counters
 - **E-046** — 41.35: round upwards when counting trucks lost with a supply dump
+- **E-056** — 41.5: the barrage-point columns run in pairs up to 19–20, then 21 or more; the flak target is flak destruction
 - **E-047** — 41.65: when the convoy missions are completed all shipments are considered landed
 - [R-196](../rulings/R-196.md) — Africa-based fighters fly no CAP for or against Axis convoys
 

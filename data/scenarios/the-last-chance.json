@@ -663,7 +663,7 @@
         "unit:cw:44-recce"
        ],
        "notes": [
-        "Printed TOE differences not encoded: the 11th Hussars at 8, the 3rd RHA as a regular artillery unit with 6 TOE of 25-pounders, the 2nd Derbyshire Yeomanry at 6."
+        "Printed TOE differences, listed in the side's special rules but not set on the units: the 11th Hussars at 8, the 3rd RHA as a regular artillery unit with 6 TOE of 25-pounders, the 2nd Derbyshire Yeomanry at 6."
        ]
       },
       {
@@ -720,7 +720,7 @@
        ],
        "notes": [
         "The attached four are Hammerforce, an ad hoc brigade-level group with no HQ counter.",
-        "The 4/6 SA Armoured Car Regiment, formed from the 4th and 6th, may use either counter (max TOE 8); the data places the 4th's. Its starting TOE of 7 is not encoded.",
+        "The 4/6 SA Armoured Car Regiment, formed from the 4th and 6th, may use either counter (max TOE 8); the data places the 4th's. Its starting TOE of 7 is listed in the side's special rules but not set on the unit.",
         "The 11th RHA is its self-propelled counter (unit:cw:11-rha), not the 1st Support Group's towed one."
        ]
       },
@@ -1484,7 +1484,12 @@
     "None in The Last Chance (63.38)."
    ],
    "special": [
-    "Tank compositions per 63.32 (e.g. 40 RTR 8 Valentines, 46 RTR 10, 50 RTR 9, 8 RTR 10; mixed Grant/Sherman/Crusader squadrons for the armoured brigades; 42 and 44 RTR 10 Scorpions each). Full table: see s63-notes.md; not encoded per unit in time.",
+    "Tank TOE (63.32), Valentine and Scorpion battalions: 40 RTR 8 Valentine; 46 RTR 10 Valentine; 50 RTR 9 Valentine; 8 RTR 10 Valentine (starts attached to the 1st SA Division); 42 RTR and 44 RTR 10 Scorpion each.",
+    "Tank TOE (63.32), cavalry and yeomanry: 3rd Hussars 2 Grant, 2 Sherman, 3 Crusader I (starts attached to the 2nd NZ Division); Royal Wiltshire Yeomanry 3 Grant, 2 Sherman, 3 Crusader I; Warwickshire Yeomanry 3 Grant, 3 Sherman, 3 Crusader II; 9th Australian Divisional Cavalry 3 Crusader II, 1 Stuart (ID code 11); Royal Scots Greys 4 Stuart, 3 Grant; 4/8 Hussars 9 Stuart; the Royal Wiltshire Yeomanry and the 9th Australian Cavalry count as tank battalions for these scenarios.",
+    "Tank TOE (63.32), armoured brigades: 1 RTR 4 Stuart, 5 Grant; 5 RTR 4 Crusader II, 5 Grant; 4 CLY 6 Crusader II, 2 Grant; Queen's Bays 7 Sherman, 3 Crusader II; 9th Lancers 6 Sherman, 4 Crusader II; 10th Hussars 5 Sherman, 5 Crusader II; 7th Motor Brigade HQ 1 Churchill.",
+    "Tank TOE (63.32), 8th and 24th Armoured Brigades: 3 RTR 3 Crusader III, 2 Sherman, 3 Grant; Nottinghamshire Yeomanry and Staffordshire Yeomanry each 3 Crusader III, 2 Sherman, 4 Grant; 41 RTR and 45 RTR each 3 Crusader III, 6 Sherman; 47 RTR 3 Crusader III, 7 Sherman.",
+    "Other TOE (63.31): 11th Hussars 8; 3rd RHA, now a regular artillery unit, 6 of 25-pounders; 2nd Derbyshire Yeomanry 6; 4/6 SA Armoured Car 7 (maximum 8).",
+    "The three Commonwealth Tank Delivery Squadrons (22.6) start in Cairo (63.31). They have no counters in the OA data.",
     "Optional upgrades (63.31 A-E): foot battalions may add 1 TOE of 6-pdr AT, motorised battalions 2; up to 40% (rounded up) of AT units swap 2-pdr for 6-pdr; armoured cars upgrade free; 18-pdr and 18/25-pdr artillery may become 25-pdr.",
     "4/8 Hussars uses the 8 Hus counter (maximum TOE 10); 4/6 SA Armoured Car uses either counter (maximum TOE 8).",
     "Alexandria and Cairo hold unlimited supply; first-line trucks not carrying men may start loaded. No temporary repair facility (63.35)."
@@ -2383,10 +2388,11 @@
    ],
    "special": [
     "Every Axis infantry-type unit starts at two-thirds of its maximum TOE, fractions up (63.41).",
-    "Tank TOE (63.42): I/5 Pz: PzII x2, PzIIIE x1, PzIIIH x4, PzIIIJ Special x4. II/5 Pz: PzII x2, PzIIIE x2, PzIIIH x4, PzIIIJ Special x4, PzIVE x1. I/8 Pz: PzII x1, PzIIIH x4, PzIIIJ Special x5, PzIVF2 Special x3. II/8 Pz: PzII x1, PzIIIG x1, PzIIIH x3, PzIIIJ Special x3, PzIVF2 x3, PzIVG x1 (letter unclear). LII(M) and VIII(M): M13/40 x6 each. I(L): L6 x6; II(L): L6 x4.",
+    "Tank TOE (63.42): I/5 Pz: PzII x2, PzIIIE x1, PzIIIH x4, PzIIIJ Special x4. II/5 Pz: PzII x2, PzIIIE x2, PzIIIH x4, PzIIIJ Special x4, PzIVE x1. I/8 Pz: PzII x1, PzIIIH x4, PzIIIJ Special x5, PzIVF2 Special x3. II/8 Pz: PzII x1, PzIIIG x1 (letter unclear), PzIIIH x3, PzIIIJ Special x5, PzIVF2 x3, PzIVG x1 (letter unclear). LII(M) and VIII(M): M13/40 x6 each. I(L): L6 x6; II(L): L6 x4.",
     "Under repair at Tobruk: 3 PzIIIH and 1 PzIVD broken down (63.42).",
     "Upgrades (63.48): armoured cars and armoured recce upgrade free; two of Pistoia, Pavia, Bologna, Brescia swap their 75mm heavy AA for 2 TOE of 90mm; 605th SP has 6 TOE of Marder; 3.7cm AT in 15th and 21st Pz become 5cm, and their 5cm (and 90th Light's) become 7.62cm Pak(R); four Italian and two German brigade HQs become ad hoc AT batteries of 4 TOE (Italian AT guns / 2.8cm); Italian divisional 75/18 become 75/27; Littorio and Ariete SP battalions have 4 TOE of Semovente 75/18 each; the 164th's two III/220 battalions get 3 TOE 15cm K18 and 3 TOE 15cm sFH18; 149, 526 and 533 coastal battalions get 3 TOE of 15cm sIG33, 17cm K18 and 21cm Mrs18 respectively.",
-    "The 10th Italian Light Flotilla and Raid on Rommel rules are not used (63.5)."
+    "The 10th Italian Light Flotilla and Raid on Rommel rules are not used (63.5).",
+    "The German Mobile Tank Recovery Squadron (22.6) starts in Benghazi (63.41). It has no counter in the OA data."
    ],
    "broken_down": [
     {

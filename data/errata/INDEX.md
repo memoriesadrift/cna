@@ -64,3 +64,5 @@ listed here alone.
 | E-052 | 56.25 | clarification (2021) | rules/logistics/50-ports-and-shipping.md | arriving tonnage may be allocated to any OpStage of the turn |
 | E-053 | 56.31 | addition (2021) | rules/logistics/50-ports-and-shipping.md | coastal shipping moves four Tripoli–Tunis boxes per Stage |
 | E-054 | 56.29 | addition (2021) | rules/logistics/50-ports-and-shipping.md | optional rerouting of convoy level letters |
+| E-055 | 4.44 | correction and addition (2021) | data/errata/E-055.json → data/tables/aircraft-characteristics.json; rules/air/10-aircraft-and-sgsus.md | Cant Z. 506B range 110; no D capability for the Bf 109E; Bf 110 fighter maneuver 32 by night, 30 by day |
+| E-056 | 41.5 | correction (2021) | data/errata/E-056.json → data/tables/air-bombardment.json; rules/air/60-bombing.md | barrage-point headings realigned, the last column 21+; Flak Suppression reads Flak Destruction |
