@@ -78,7 +78,11 @@ hex **pinned** ([below](#pinned-by-bombing)); for this, a tank or gun unit
 (artillery, anti-tank) counts as two, and AA units may be pinned the same
 way. The defender chooses which units as for an artillery barrage (12.2).
 Units in a major city cannot be bombed until its fortification level is
-down to 1 or less.
+down to 1 or less. This restriction is the city's alone: it does
+not come from fortification counters. Units in level-2 fortifications outside
+a major city may be bombed, with the column moved one to the left.
+
+::: errata E-045 — 41.31: the major-city restriction does not apply to fortification counters
 
 ::: spi 41.32
 
@@ -104,7 +108,10 @@ torpedoed (41.6, 41.7). Axis coastal shipping cannot be bombed.
 
 **Supply dumps (B-SD).** The result is how much of every kind of supply in
 the dump is destroyed, as a percentage. Unattached trucks in the hex also lose one truck
-point per full 10 % destroyed, chosen by the defender and spread evenly.
+point for every 10 % destroyed or part of 10 % (round upwards), chosen by the
+defender and spread evenly.
+
+::: errata E-046 — 41.35: round upwards when counting trucks lost with a supply dump
 
 ::: spi 41.36
 
@@ -230,6 +237,10 @@ procedure:
 6. The convoy's flak fires.
 7. The Commonwealth bombs. Survivors return in the strategic air recovery
    stage.
+
+Once the convoy missions are complete, every shipment counts as landed.
+
+::: errata E-047 — 41.65: when the convoy missions are completed all shipments are considered landed
 
 ::: spi 41.66 41.67 41.68
 

@@ -40,7 +40,8 @@ Every mission except a transfer runs in this order:
 
 Only an aircraft with an assigned mission may fly, unless it is making an
 emergency flight ([flight](30-flight-and-maintenance.md#emergency-flight)),
-and none may take off while an enemy land combat unit is adjacent. The
+and none may take off while an enemy land combat unit is adjacent, except
+from a facility in a major city ([37.31](30-flight-and-maintenance.md#emergency-flight)). The
 mission is written next to the aircraft on its squadron sheet, in any
 shorthand, for the Operations Stage or strategic air phase.
 
@@ -252,9 +253,12 @@ village, an air facility or an oasis.
 
 No drops in a sandstorm or rainstorm. There is no drift and no loss: units
 land in the target hex. Dropped units move and fight normally but may not
-voluntarily go past their CPA in the stage they land. Any number of TOE
+voluntarily go past their CPA in the stage they land, and they count as
+having already used **5 CP** of it. Any number of TOE
 strength points may be dropped, as transports allow, but no unit may be
 dropped more than once a month (twelve Operations Stages).
+
+::: errata E-043 — 42.47: airdropped units are considered to have used 5 CP already
 
 ::: spi 42.46
 

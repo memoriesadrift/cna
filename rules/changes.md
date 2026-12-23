@@ -20,6 +20,8 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 ## [Movement](./40-movement.md)
 
 - **E-031** — 8.37: footnote 4 (Alexandria and Cairo are level-three fortifications) belongs to Major City, not Swamp; a track does not cost 1 CP — it halves the hex terrain's cost, as footnote 8 says
+- **E-041** — 8.73: units travelling by rail earn no reorganisation points that stage
+- **E-040** — 8.86: reinforcements and replacements arriving in Tunis or Tripoli may move from the box in their arrival stage
 - [R-004](../rulings/R-004.md) — a formation mixing foot and vehicle elements pays the dearer terrain cost and obeys both sets of prohibitions
 - [R-117](../rulings/R-117.md) — a swamp hex entered along a constructed railroad costs the road rate
 - [R-002](../rulings/R-002.md) — road and track stubs that run into a hex without leading anywhere are ignored
@@ -155,12 +157,18 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Air Game — flight and maintenance](./air/30-flight-and-maintenance.md)
 
+- **E-042** — 37.31: air facilities in major cities are immune to adjacent enemy units; their aircraft may always fly
 - [R-168](../rulings/R-168.md) — off-map air distances: shortest path through the charted points; P closes the country nearer the barred place
 - [R-112](../rulings/R-112.md) — whether the refit additions follow the aircraft's nation or the SGSU's
 - [R-174](../rulings/R-174.md) — refit and repair costs with the Air Game and abstract logistics
 
+## [Air Game — missions](./air/40-missions.md)
+
+- **E-043** — 42.47: airdropped units are considered to have used 5 CP already
+
 ## [Air Game — fighters](./air/50-fighters.md)
 
+- **E-044** — 40.27: a mission may be intercepted repeatedly, each time in a different hex
 - [R-115](../rulings/R-115.md) — no rating-5 pilots
 - [R-196](../rulings/R-196.md) — Africa-based fighters fly no CAP for or against Axis convoys
 - [R-195](../rulings/R-195.md) — flak may not fire at fighters flying flak suppression
@@ -169,6 +177,9 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Air Game — bombing](./air/60-bombing.md)
 
+- **E-045** — 41.31: the major-city restriction does not apply to fortification counters
+- **E-046** — 41.35: round upwards when counting trucks lost with a supply dump
+- **E-047** — 41.65: when the convoy missions are completed all shipments are considered landed
 - [R-196](../rulings/R-196.md) — Africa-based fighters fly no CAP for or against Axis convoys
 
 ## [Air Game — air combat and flak](./air/70-air-combat-and-flak.md)
@@ -199,6 +210,9 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Fuel](./logistics/10-fuel.md)
 
+- **E-048** — 49.13, 49.18: the fuel consumption rate of trucks and reconnaissance/armoured-car units is 1
+- **E-049** — 49.14: units may draw from a source in the hex and move beyond their capacity if the segment's fuel has been spent
+- **E-050** — 49.4: units without fuel may not assault, defend at normal strength, and unfuelled defending tanks give the attacker two columns
 - [R-043](../rulings/R-043.md) — capacity counts a part-block of CPA as a whole block
 - [R-041](../rulings/R-041.md) — part-blocks of five CP are rounded up for each Movement Segment's draw
 - [R-040](../rulings/R-040.md) — the per-turn loss reaches fuel in tanks; the hot-weather loss does not
@@ -241,6 +255,10 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Ports and shipping](./logistics/50-ports-and-shipping.md)
 
+- **E-051** — 55.3: in Game-Turns at convoy level G, tonnage over the ports' usual limit may come in at Tripoli
+- **E-054** — 56.29: an optional rule for rerouting the convoy level letters
+- **E-052** — 56.25: arriving tonnage may be allocated to any Operations Stage of the turn unless already designated elsewhere
+- **E-053** — 56.31: Axis coastal ships move four Tripoli–Tunis boxes per Stage
 - [R-081](../rulings/R-081.md) — a port is major if the chart gives it an incoming stacking-point figure above zero
 - [R-027](../rulings/R-027.md) — Tobruk's maximum level is the chart's 5; the campaigns start it at 2, not the printed 7
 - [R-080](../rulings/R-080.md) — port capacity is per Operations Stage; Strategic Phase arrivals count against the stage they land in

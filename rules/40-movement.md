@@ -169,7 +169,7 @@ from either side.
 Delta, is treated as salt marsh). Crossing a wadi hexside costs CP for every
 unit and gives vehicles a breakdown factor of 8. A road cancels the wadi;
 a track halves the crossing cost. On a road a vehicle pays the
-road breakdown rate (2 BP); on a track, 4 BP rather than 8. In a **rainstorm**
+road breakdown rate (½ BP); on a track, 4 BP rather than 8. In a **rainstorm**
 stage, wadis in the affected map sections are impassable except by road;
 crossing a flooded wadi by road costs +2 CP with no extra breakdown (still
 ½ BP).
@@ -317,6 +317,8 @@ a stack is units and/or supplies. Limits:
 
 - a rail-moving unit must begin the stage on a rail hex, must have spent
   **no CP** on anything that stage, and must not be in an enemy ZOC;
+- it earns **no reorganisation points** in a stage in which it travels by
+  rail;
 - it may never enter an enemy ZOC or an enemy-occupied hex on the way;
 - at most **2 stacking points** per stack (large brigades split up); supply
   limits are in [§32](95-abstract-logistics-and-air.md);
@@ -328,6 +330,8 @@ Units and supplies may be picked up and set down anywhere along the line, so
 long as the stacking, direction and no-CP-spent conditions all hold; one run
 may carry both at once, and both the stacking and the supply limit are checked
 at every point of it (ruling [R-005](../rulings/R-005.md)).
+
+::: errata E-041 — 8.73: units travelling by rail earn no reorganisation points that stage
 
 ## Tripoli and Tunisia (off-map boxes)
 
@@ -362,8 +366,12 @@ Leaving the map for Tripolitania requires starting the stage in hex
 the Tripolitania box; more than 5 stacking points arriving together are
 strung along the road in consecutive hexes from that box (5, 5, 3 …).
 
-Reinforcements and replacements landing in Tunis or Tripoli may not leave
-that box in the stage they arrive. The boxes and in-transit boxes have no
+Reinforcements and replacements landing in Tunis or Tripoli may move out of
+that box in the Operations Stage they arrive.
+
+::: errata E-040 — 8.86: reinforcements and replacements arriving in Tunis or Tripoli may move from the box in their arrival stage
+
+The boxes and in-transit boxes have no
 stacking limit and unlimited water; the region boxes also count as unlimited
 supply dumps and as airfields with enough facilities, non-transferable
 supply and ground crew for every Axis aircraft. A truck or motorisation

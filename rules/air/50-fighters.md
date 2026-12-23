@@ -108,7 +108,11 @@ before numbers are revealed, the owner of an offensive CAP may demand an
 enemy mission's path of flight. If it crosses his fighters' hex or
 air ZOC he may intercept it there: air-to-air combat follows, and survivors
 fly on to their mission. Offensive CAP may intercept one mission per
-Operations Stage.
+Operations Stage. One mission, however, may be intercepted several times on
+its way: by one CAP, then after flying on by another, and so on, provided each
+interception is in a different hex.
+
+::: errata E-044 — 40.27: a mission may be intercepted repeatedly, each time in a different hex
 
 ## Scramble
 

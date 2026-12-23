@@ -145,7 +145,7 @@ supply dump ([R-171](../../rulings/R-171.md)).
 - A dummy supply unit that is bombed or strafed is revealed and removed,
   whatever the roll (as a dummy dump, 54.12).
 - 41.35's "unattached trucks" are the hex's motorisation points not
-  attached to a combat unit: one point lost per full 10 %.
+  attached to a combat unit: one point lost per 10 % or part of 10 %.
 
 **Trucks.** Motorisation points are trucks (47.51), and which kind depends
 on what they are attached to:

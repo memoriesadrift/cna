@@ -68,9 +68,13 @@ from the rate (item 2).
    multiple of five, count its last part-block as a whole one: a CPA of 22
    at rate 4 is five blocks, a capacity of 20.
 
-*Example.* A Strength Point of armoured cars with rate 2 moves and spends
+Trucks and reconnaissance or armoured-car units consume at a rate of **1**.
+
+::: errata E-048 — 49.13, 49.18: the fuel consumption rate of trucks and reconnaissance/armoured-car units is 1
+
+*Example.* A Strength Point of armoured cars (rate 1) moves and spends
 13 CP. That is two full blocks of five and one part-block, so three blocks:
-it burns 3 × 2 = **6** Fuel Points.
+it burns 3 × 1 = **3** Fuel Points.
 
 ::: ruling R-041 — part-blocks of five CP are rounded up for each Movement Segment's draw
 
@@ -97,9 +101,27 @@ At the start of each Movement Segment in which a unit moves:
    can be drawn.
 3. Move the unit.
 
+The capacity is not a strict ceiling on movement. A unit may always take fuel
+from a source in its hex and may move further than its capacity allows,
+provided it has spent the fuel that movement segment needs.
+
+::: errata E-049 — 49.14: units may draw from a source in the hex and move beyond their capacity if the segment's fuel has been spent
+
 Filling up costs no CP. If the unit moves again later in the same
 Operations Stage, it draws from whatever is in its new hex, or from its own
 tanks.
+
+## Units without fuel
+
+- **Motorised infantry** with no fuel may not close assault unless it
+  dismounts. It defends at normal strength but has its non-motorised CPA.
+- **Mechanised units and tank, armoured-car and reconnaissance units** with no
+  fuel may not close assault or armour assault. They defend at normal
+  strength.
+- If the defending tank-type units have no fuel, the attacker's column is
+  shifted **two** in the attacker's favour.
+
+::: errata E-050 — 49.4: units without fuel may not assault, defend at normal strength, and unfuelled defending tanks give the attacker two columns
 
 ## Siphoning
 

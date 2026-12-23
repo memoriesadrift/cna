@@ -146,7 +146,7 @@ harbour is hard to choke and quick to reopen.
 ::: spi 55.27
 
 Enemy bombers may lay mines in a harbour
-(SPI 41.3; the Air Game is not yet restated here); each mine laid lowers the port one
+(SPI 41.3, [bombing](../air/60-bombing.md)); each mine laid lowers the port one
 level. To sweep:
 
 1. The port's owner must have an engineer unit (as for clearing) in the port.
@@ -170,6 +170,12 @@ Data: [`data/tables/port-capacity.json`](../../data/tables/port-capacity.json).
 Stacking points and tons are per Operations Stage at maximum level; "na"
 means none. Stacking points and tons are separate allowances; replacement
 points landed by an Axis convoy count against stacking points, not tons.
+
+In a Game-Turn whose Axis convoy level is **G**, the Axis ports may be unable
+to take everything that arrives, even before any Commonwealth bombing. Any
+excess over the usual limit may then be landed at **Tripoli**.
+
+::: errata E-051 — 55.3: in Game-Turns at convoy level G, tonnage over the ports' usual limit may come in at Tripoli
 
 | Port | Max level | SP in | SP out | Max tons |
 |---|---|---|---|---|
@@ -230,7 +236,7 @@ and Bizerta is activated, only lanes 2, 3 and 6 can sail.
 ::: spi 56.13 56.16 56.26
 
 A convoy may be attacked by Commonwealth bombers
-(SPI 41.6; the Air Game is not yet restated here). If its lane is not
+(SPI 41.6, [bombing Axis convoys](../air/60-bombing.md#bombing-axis-convoys)). If its lane is not
 attacked, everything arrives at the lane's destination port. If it is, the
 convoy fires back with **one Flak/AA point per 1,000 tons** it carries
 (15,000 tons gives 15) and losses follow the strategic bombing
@@ -265,6 +271,14 @@ the next Game-Turn's convoys:
 4. Allot the whole cargo to lanes and so to destination ports, all at once,
    and write it on the Convoy Control Sheet.
 
+*Optional rerouting.* Players who prefer not to be bound by the chart's dates
+may rearrange its letters: count how many times each letter appears and, month
+by month, choose any letter, using each no more often than the chart does. No
+letter higher than B may be chosen twice running (the rules suggest the
+Italians use B throughout until 1941).
+
+::: errata E-054 — 56.29: an optional rule for rerouting the convoy level letters
+
 For example, planning in late February 1942 for the March I turn: March
 1942 is level B, and a roll of 3 gives 7,000 + 3 × 1,500 = 11,500, rounded
 up to 12,000 tons.
@@ -273,7 +287,11 @@ up to 12,000 tons.
 
 Within the allowance the Axis may send any mix of fuel, ammunition and
 stores. Once lanes and destinations are chosen they may not change (see
-[Shipping lanes](#shipping-lanes)).
+[Shipping lanes](#shipping-lanes)). The Axis may spread the turn's arriving
+tonnage over any of its Operations Stages, except tonnage already assigned to
+a particular stage.
+
+::: errata E-052 — 56.25: arriving tonnage may be allocated to any Operations Stage of the turn unless already designated elsewhere
 
 ### Replacements by convoy
 
@@ -338,6 +356,7 @@ its own African ports. Each is a counter with its cargo capacity in tons
 printed on it: three of 1,000 tons and one of 2,000
 (`data/tables/axis-coastal-ships.json`).
 
+- A coastal ship moves four of the **Tripoli–Tunis** boxes per Stage.
 - A coastal ship has a CPA of **50**, for movement only; each sea hex costs
   1 CP. It needs no fuel.
 - It may call at several ports in one move, unloading at each, while its CP
@@ -345,6 +364,8 @@ printed on it: three of 1,000 tons and one of 2,000
 - It may not be attacked from the air or from land.
 - It may not enter a port at efficiency level zero, nor any port held by
   the enemy.
+
+::: errata E-053 — 56.31: Axis coastal ships move four Tripoli–Tunis boxes per Stage
 
 ::: spi 56.32 56.34
 

@@ -49,3 +49,18 @@ listed here alone.
 | E-037 | 50.2 | addition (2021) | data/errata/E-037.json → data/tables/ammunition-consumption.json; rules/logistics/20-ammunition-and-stores.md | infantry spends one Ammunition Point per TOE Strength Point used |
 | E-038 | 50.12 | correction (2021) | rules/logistics/20-ammunition-and-stores.md | a unit without ammunition surrenders only when assaulted, anti-armour or close; an Enemy ZOC or a barrage does not capture it (R-191) |
 | E-039 | 35.23 | correction (2021) | rules/air/10-aircraft-and-sgsus.md | the Commonwealth squadron holds 12 ready and 4 reserve aircraft to June 1941, not 15 and 5 (R-193) |
+| E-040 | 8.86 | correction (2021) | rules/40-movement.md | arrivals in Tunis or Tripoli may move from the box in their arrival stage |
+| E-041 | 8.73 | addition (2021) | rules/40-movement.md | units travelling by rail earn no reorganisation points that stage |
+| E-042 | 37.31, 39.11 | clarification (2021) | rules/air/30-flight-and-maintenance.md, rules/air/40-missions.md | facilities in major cities are immune to adjacent enemy units; their aircraft may always fly |
+| E-043 | 42.47 | addition (2021) | rules/air/40-missions.md | airdropped units are considered to have used 5 CP |
+| E-044 | 40.27 | clarification (2021) | rules/air/50-fighters.md | a mission may be intercepted more than once, each time in a different hex |
+| E-045 | 41.31 | clarification (2021) | rules/air/60-bombing.md | the major-city restriction does not apply to fortification counters |
+| E-046 | 41.35 | clarification (2021) | rules/air/60-bombing.md, rules/air/90-abstract-logistics.md | round trucks lost with a supply dump upwards |
+| E-047 | 41.65 | clarification (2021) | rules/air/60-bombing.md | once the convoy missions are completed all shipments are landed |
+| E-048 | 49.13, 49.18 | addition (2021) | rules/logistics/10-fuel.md | trucks and reconnaissance/armoured cars consume fuel at rate 1 |
+| E-049 | 49.14 | clarification (2021) | rules/logistics/10-fuel.md | fuel capacity is not a strict limit on movement |
+| E-050 | 49.4 | addition (2021) | rules/logistics/10-fuel.md | what unfuelled motorised and tank-type units may do |
+| E-051 | 55.3 | clarification (2021) | rules/logistics/50-ports-and-shipping.md | at convoy level G any excess over port limits may come in at Tripoli |
+| E-052 | 56.25 | clarification (2021) | rules/logistics/50-ports-and-shipping.md | arriving tonnage may be allocated to any OpStage of the turn |
+| E-053 | 56.31 | addition (2021) | rules/logistics/50-ports-and-shipping.md | coastal shipping moves four Tripoli–Tunis boxes per Stage |
+| E-054 | 56.29 | addition (2021) | rules/logistics/50-ports-and-shipping.md | optional rerouting of convoy level letters |
