@@ -366,16 +366,13 @@ Tactical Shipping Segment of the Organization Phase.
 
 ::: spi 57.0
 
-::: ruling R-026 — unlimited supply is in Cairo; the Italian campaign adds Alexandria
+::: ruling R-190 — unlimited supply is in Cairo and Alexandria
 
-The Commonwealth never ships supplies into Africa. Its stock in **Cairo** of every
-supply type (fuel, ammunition, water, stores) never runs out; its problem is only
-moving them forward. Commonwealth ships use no supplies. Its troops and
+The Commonwealth never ships supplies into Africa. Its stock in **Cairo and
+Alexandria** of every supply type (fuel, ammunition, water, stores) never runs
+out; its problem is only moving them forward. Commonwealth ships use no supplies. Its troops and
 equipment come by the Reinforcement Schedule and the Commonwealth
 replacement system ([Replacements](../70-organisation.md)).
-
-In the Italian campaign only, Alexandria is an unlimited source as well,
-because that scenario's set-up says so; every other game uses Cairo alone.
 
 ---
 

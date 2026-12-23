@@ -1,0 +1,91 @@
+{
+  "id": "E-036",
+  "table": "anti-aircraft-results",
+  "affects": [
+    "46.3",
+    "46.4"
+  ],
+  "sources": [
+    "CNA1979:46.3",
+    "CNA1979:46.4"
+  ],
+  "summary": "July 2021 integrated edition, 46.4: the Flak Adjustment Chart is wrong and the notes under the Anti-Aircraft Combat Results Table are right. The density bands become one column for every full twelve bomber- or transport-class aircraft in the target group beyond twelve (nine columns at most, the table having ten)",
+  "patches": [
+    {
+      "op": "replace",
+      "path": "/density_shift",
+      "value": [
+        {
+          "planes": {
+            "from": 1,
+            "to": 23
+          },
+          "shift": 0
+        },
+        {
+          "planes": {
+            "from": 24,
+            "to": 35
+          },
+          "shift": 1
+        },
+        {
+          "planes": {
+            "from": 36,
+            "to": 47
+          },
+          "shift": 2
+        },
+        {
+          "planes": {
+            "from": 48,
+            "to": 59
+          },
+          "shift": 3
+        },
+        {
+          "planes": {
+            "from": 60,
+            "to": 71
+          },
+          "shift": 4
+        },
+        {
+          "planes": {
+            "from": 72,
+            "to": 83
+          },
+          "shift": 5
+        },
+        {
+          "planes": {
+            "from": 84,
+            "to": 95
+          },
+          "shift": 6
+        },
+        {
+          "planes": {
+            "from": 96,
+            "to": 107
+          },
+          "shift": 7
+        },
+        {
+          "planes": {
+            "from": 108,
+            "to": 119
+          },
+          "shift": 8
+        },
+        {
+          "planes": {
+            "from": 120,
+            "to": null
+          },
+          "shift": 9
+        }
+      ]
+    }
+  ]
+}

@@ -40,16 +40,18 @@ Only points actually committed to the fire or the assault pay. Pinned units,
 units that retreated into the hex and units held back share any losses but
 spend nothing ([R-013](../../rulings/R-013.md)).
 
-::: ruling R-050 — out of ammunition means none in the unit or its hex; surrender on being attacked or at the end of an Enemy phase in an Enemy ZOC
+::: ruling R-191 — out of ammunition means none in the unit or its hex; only an assault makes it surrender
+
+::: errata E-038 — 50.12: a unit without ammunition surrenders only when assaulted (anti-armour or close), not for being barraged or in an Enemy ZOC
 
 A unit is **without ammunition** only when neither it nor its hex (attached
 trucks or a dump) holds any Ammunition Points. Such a unit is useless in combat:
 
 1. It may not fire or assault, and may not even defend in an assault.
 2. It has **no Zone of Control**.
-3. It **surrenders** and is captured the moment an Enemy unit barrages or
-   assaults it, or at the end of any Enemy phase in which it is in an
-   Enemy ZOC.
+3. It **surrenders** and is captured when an Enemy unit assaults it, by
+   anti-armour fire or close assault. A barrage, or simply being in an Enemy
+   ZOC, does not make it surrender.
 4. It may not move into an Enemy ZOC unless the hex it enters already holds
    a Friendly unit that has ammunition, or a supply dump. It may also enter
    in company with such a unit.
@@ -69,10 +71,13 @@ spent for each TOE Strength Point that performs it. The rates are in the
 | Barrage (and flak) | 4 |
 | Anti-armour fire | 3 |
 | Close assault (armor-class, gun-class, MG and heavy-weapons infantry) | 2 |
+| Close assault (other infantry) | 1 |
 | Anti-air fire at one target group | 2 |
 | Rearm any part of a squadron's tacair rating | 1 |
 | Rearm one plane with bombs, torpedoes or mines | 1 |
 | Air-to-air combat and/or strafing | the plane's tacair rating / bombload |
+
+::: errata E-037 — 50.2: infantry spends one Ammunition Point for each TOE Strength Point used
 
 1. A unit with more than one kind of strength (a tank has anti-armour and
    assault strengths) pays the rate of the function it is using at that

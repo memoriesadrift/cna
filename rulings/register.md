@@ -40,7 +40,7 @@ cases it touches; [how rulings work](./README.md) explains how to propose or dis
 | [R-023](./R-023.md) | Close assault, defender +2 column: readings 34–36 | accepted | 15.79 |
 | [R-024](./R-024.md) | Morale Modifier Table, cohesion −4: reading 56 | accepted | 17.4 |
 | [R-025](./R-025.md) | When does coastal shipping move? | accepted | 48.0, 56.32 |
-| [R-026](./R-026.md) | Where is the Commonwealth's unlimited supply: Cairo, or Cairo and Alexandria? | accepted | 57.0, 60.44 |
+| [R-026](./R-026.md) | Where is the Commonwealth's unlimited supply: Cairo, or Cairo and Alexandria? | superseded | 57.0, 60.44 |
 | [R-027](./R-027.md) | Tobruk's port efficiency level | accepted | 55.12, 55.25, 55.3, 60.7, 61.6 |
 | [R-030](./R-030.md) | Order of the Logistics organisation segments | accepted | 48.0 |
 | [R-031](./R-031.md) | When the land-support air phase is taken | accepted | 48.0 |
@@ -49,7 +49,7 @@ cases it touches; [how rulings work](./README.md) explains how to propose or dis
 | [R-041](./R-041.md) | Part-blocks of 5 CP: per move or across the stage? | accepted | 49.13, 49.15, 49.16 |
 | [R-042](./R-042.md) | How the evaporation rates combine | accepted | 49.3, 29.3 |
 | [R-043](./R-043.md) | Fuel capacity when the CPA is not a multiple of five | accepted | 49.13, 49.14 |
-| [R-050](./R-050.md) | What is a unit "without ammunition", and when does it surrender? | accepted | 50.0, 50.12, 50.15 |
+| [R-050](./R-050.md) | What is a unit "without ammunition", and when does it surrender? | superseded | 50.0, 50.12, 50.15 |
 | [R-051](./R-051.md) | Rounding of captured ammunition and stores | accepted | 50.16, 51.16 |
 | [R-052](./R-052.md) | Stores attrition: timing, base and small units | accepted | 51.21, 51.22 |
 | [R-053](./R-053.md) | Prisoner stores: per stage within a per-turn distribution | accepted | 51.0, 51.12, 51.17, 28.15 |
@@ -87,10 +87,10 @@ cases it touches; [how rulings work](./README.md) explains how to propose or dis
 | [R-110](./R-110.md) | Graziani's Offensive victory supply without the Logistics Game | accepted | 60.81, 60.92, 32.16 |
 | [R-111](./R-111.md) | Is the Flak printed on the map heavy? | accepted | 40.74, 46.1 |
 | [R-112](./R-112.md) | Refit additions: by the aircraft's nation or the SGSU's? | accepted | 38.35, 38.38 |
-| [R-113](./R-113.md) | Two density shifts for flak | accepted | 46.3, 46.4 |
+| [R-113](./R-113.md) | Two density shifts for flak | superseded | 46.3, 46.4 |
 | [R-114](./R-114.md) | Anti-air units with the Air Game and abstract logistics | accepted | 47.0, 32.81, 32.82, 32.83, 32.84 |
 | [R-115](./R-115.md) | Are there rating-5 pilots? | accepted | 40.15, 34.83, 34.88, 34.89 |
-| [R-116](./R-116.md) | Commonwealth squadron size before July 1941 | accepted | 35.23 |
+| [R-116](./R-116.md) | Commonwealth squadron size before July 1941 | superseded | 35.23 |
 | [R-117](./R-117.md) | What a swamp hex costs a unit that enters it by railroad | accepted | 8.37, 8.33, 8.47 |
 | [R-118](./R-118.md) | The CP a holding-off failure retreat costs | accepted | 10.36, 6.2, 8.31 |
 | [R-119](./R-119.md) | Supply units, real or dummy, in a supply trace | accepted | 32.13, 32.16, 32.18, 10.26, 60.81, 60.92 |
@@ -137,7 +137,7 @@ cases it touches; [how rulings work](./README.md) explains how to propose or dis
 | [R-160](./R-160.md) | Where Rommel's Arrival's unattached motorisation points start | accepted | 61.72, 59.63, 59.66 |
 | [R-161](./R-161.md) | Whether a player's set-up fortifications are optional | accepted | 63.75, 61.6 |
 | [R-162](./R-162.md) | Whether works placed at set-up obey the construction site rules | accepted | 24.36, 24.44, 61.6, 63.75, 63.76, 63.77 |
-| [R-163](./R-163.md) | What units hold at the start of a Logistics Game | accepted | 59.5, 49.14, 50.17 |
+| [R-163](./R-163.md) | What units hold at the start of a Logistics Game | superseded | 59.5, 49.14, 50.17 |
 | [R-164](./R-164.md) | A combat unit with no TOE strength points left | accepted | 3.5, 10.11, 10.15, 10.29, 12.22, 19.62, 21.42 |
 | [R-165](./R-165.md) | What Malta's starting capacity counts | accepted | 44.13, 44.14, 60.46, 61.34, 62.36 |
 | [R-166](./R-166.md) | Which hexes Operation Crusader's pipeline fills | accepted | 62.5, 52.24 |
@@ -163,6 +163,14 @@ cases it touches; [how rulings work](./README.md) explains how to propose or dis
 | [R-187](./R-187.md) | "Any two villages or cities in Egypt" in Rommel's Arrival | accepted | 61.8 |
 | [R-188](./R-188.md) | A blind barrage may betray a dummy tank formation | accepted | 3.62, 12.23, 16.42, 16.45 |
 | [R-189](./R-189.md) | A set-up stack over the stacking ceiling | accepted | 9.14, 59.65 |
+| [R-190](./R-190.md) | Commonwealth unlimited supply is in Cairo and Alexandria | accepted | 57.0, 60.44, 61.36, 63.35 |
+| [R-191](./R-191.md) | Which units are without ammunition, and only an assault captures them | accepted | 50.0, 50.12, 50.15 |
+| [R-192](./R-192.md) | The flak density shift follows the notes under the results table | accepted | 46.3, 46.4 |
+| [R-193](./R-193.md) | Commonwealth squadrons hold 12 and 4 until June 1941 | accepted | 35.23 |
+| [R-194](./R-194.md) | What units hold at the start of a Logistics Game, with the 2021 rates | accepted | 59.5, 49.13, 49.14, 50.17, 50.2 |
+| [R-195](./R-195.md) | Flak may not fire at fighters flying flak suppression | accepted | 40.72, 46.24 |
+| [R-196](./R-196.md) | Africa-based fighters fly no CAP over the Axis convoys | accepted | 40.24, 41.63 |
+| [R-197](./R-197.md) | The Bf 110 has a maneuver rating of 30 by day | accepted | 4.44, 40.92 |
 
 ## Variants
 

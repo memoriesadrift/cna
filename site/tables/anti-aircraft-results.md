@@ -10,6 +10,10 @@ aside: false
 
 Used in [Air Game — air combat and flak](/rules/air/70-air-combat-and-flak).
 
+::: tip Errata applied
+- **E-036** — July 2021 integrated edition, 46.4: the Flak Adjustment Chart is wrong and the notes under the Anti-Aircraft Combat Results Table are right. The density bands become one column for every full twelve bomber- or transport-class aircraft in the target group beyond twelve (nine columns at most, the table having ten)
+:::
+
 ## Fighter missions
 
 | Result | From 1 | 5 | 9 | 13 | 17 | 21 | 25 | 29 | 33 | 37 |
@@ -49,10 +53,16 @@ Used in [Air Game — air combat and flak](/rules/air/70-air-combat-and-flak).
 
 | Planes | Shift |
 |---|---|
-| 1–23 | 0 |
-| 24–47 | 1 |
-| 48–71 | 2 |
-| 72+ | 3 |
+| 1–23 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 0 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 24–35 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 1 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 36–47 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 2 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 48–59 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 3 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 60–71 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 4 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 72–83 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 5 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 84–95 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 6 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 96–107 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 7 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 108–119 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 8 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
+| 120+ <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> | 9 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-036">E-036</a> |
 
 - **Columns:** <span class="wrap">1–4, 5–8, 9–12, 13–16, 17–20, 21–24, 25–28, 29–32, 33–36, 37+</span>
 
@@ -61,7 +71,7 @@ Used in [Air Game — air combat and flak](/rules/air/70-air-combat-and-flak).
 - Anti-Aircraft Combat Results Table (46.3, chart page 13, jp2 107, printed upside down in the scan). Read twice, from the archive.org scan and the community chart PDFs (Shared Charts.pdf p. 13): 180 cells compared, 1 differs, in dots only (one range printed '41....54'). Another prints '31..43'. Both are ranges like the rest.
 - columns are flak points firing at one target group (never divided by ten). dice is the two-dice range read in order (11 to 66) that gives the row's result in that column; null where the column has no such result. Read down the column to the row whose range holds the roll.
 - fighter_missions: aircraft destroyed (groups c-e of 46.26). other_missions: rolled twice in the same column, once on destroyed and once on aborted (groups a-b).
-- The table's own notes add a density shift: against an other-missions group of bomber- or transport-class aircraft, one column right for each twelve aircraft beyond twelve. The Flak Adjustment Chart (46.4, density_shift here) instead counts all non-fighter aircraft over the hex in bands of 24; the two disagree; R-113 uses density_shift and not the notes.
+- The table's own notes add a density shift: against an other-missions group of bomber- or transport-class aircraft, one column right for each twelve aircraft beyond twelve. The Flak Adjustment Chart (46.4) instead counts all non-fighter aircraft over the hex in bands of 24; the 2021 integrated edition says that chart is wrong and the notes right (R-192). density_shift here holds the chart's bands as printed; errata E-036 replaces them with the notes' bands.
 - density_shift (the Flak Adjustment Chart, 46.4) is on chart page 11: read from the community chart PDFs (Shared Charts.pdf p. 11) and the archive.org scan (jp2 105), 0 of 8 cells differ.
 
 ---

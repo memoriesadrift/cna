@@ -233,8 +233,9 @@ point ([air facilities](20-air-facilities.md)). Firing uses ammunition.
    Table, in the column of the AA points firing; it gives the number of
    aircraft destroyed.
 5. **Other groups:** first shift the column in the firing player's favour
-   if the number of enemy aircraft other than fighters over the hex calls
-   for it (the Flak Adjustment Chart; night missions count separately). Then roll two dice twice in that column: once on the
+   for a large group: one column for every full twelve bomber- and
+   transport-class aircraft in the target group beyond twelve (R-192; night
+   groups are separate from day groups). Then roll two dice twice in that column: once on the
    *destroyed* rows, once on the *aborted* rows. Losses are taken first,
    then aborts.
 6. Which aircraft of a group are hit is chosen at random by any fair method
@@ -276,7 +277,7 @@ may also stack free in a landing-strip hex, and three in an airfield hex.
 - Infantry, reconnaissance and tank units fire only at the fighter-type
   group, strafers and dive bombers.
 - Fighters on flak-suppression missions and aircraft on naval convoy
-  reconnaissance are never fired on.
+  reconnaissance are never fired on (R-195).
 - A player may fire at as many target groups as he likes.
 - Replacement points have no AA until absorbed by a unit.
 
@@ -306,13 +307,15 @@ data:
 [`data/tables/anti-aircraft-results.json`](https://github.com/basmith7/cna/blob/main/data/tables/anti-aircraft-results.json).
 Ten columns of flak points, from 1–4 up to 37 or more; in each, the two-dice
 ranges for each number of aircraft destroyed (and, for other missions,
-aborted). The Flak Adjustment Chart shifts one column per band of 24
-non-fighter aircraft over the hex, up to three. The notes under the results
-table count differently (one column per twelve bombers and transports in
-the target group beyond twelve); they are **not** used: the chart governs
-(R-113).
+aborted). The notes under the results table give the density shift: one
+column per full twelve bombers and transports in the target group beyond
+twelve, so 24–35 aircraft shift one column and 36–47 two. The Flak Adjustment
+Chart (bands of 24 non-fighter aircraft over the hex) is wrong and is not
+used (R-192).
 
-::: ruling R-113 — which density shift applies to flak
+::: errata E-036 — 46.4: the Flak Adjustment Chart is wrong; the notes under the results table give the density shift
+
+::: ruling R-192 — the flak density shift follows the results table's notes, not the Flak Adjustment Chart
 
 ## Engine notes
 
@@ -324,4 +327,4 @@ the target group beyond twelve); they are **not** used: the chart governs
 - AA points are never divided by ten; sum the points chosen to fire at one
   group and use that column.
 - Keep day and night separate throughout, for target groups and for the
-  density count.
+  density count, which is per target group.

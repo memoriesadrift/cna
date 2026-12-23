@@ -1,6 +1,8 @@
 # Errata index
 
-Every SPI September 1979 errata item we have applied gets an `E-nnn` id,
+Items E-001 to E-035 are from the SPI September 1979 errata; E-036 onwards are
+corrections, clarifications and additions printed in the July 2021 integrated
+edition (marked "2021"). Every errata item we have applied gets an `E-nnn` id,
 sequential, never reused. Items that change a **table value** also get an
 overlay file `E-nnn.json` in this directory; items that only change **prose**
 are annotated in the rules file with `::: errata E-nnn — paraphrase` and
@@ -43,3 +45,7 @@ listed here alone.
 | E-033 | 8.71 | clarification | rules/logistics/40-trucks-and-dumps.md | the Axis may use the rail lines under §54.4, which was added just before printing |
 | E-034 | 60.45 | correction | rules/scenarios/10-the-italians.md | only the first paragraph of the case (the fleet's total, its deployment by the Fleet Schedule, no movement before Game-Turn 2) is correct; the lists of ships by port that follow are ignored |
 | E-035 | 4.43 | addition | data/errata/E-035.json → data/tables/reinforcement-schedule.json; rules/70-organisation.md | two Commonwealth schedule entries were left out: the 42nd RTR arrives at 28/2 with 4 medium trucks, and the 32nd Army Tank Brigade withdraws at 64/2 (Tpt 20/15), the withdrawal the 76/2 return refers to |
+| E-036 | 46.4 | correction (2021) | data/errata/E-036.json → data/tables/anti-aircraft-results.json; rules/air/70-air-combat-and-flak.md | the Flak Adjustment Chart is wrong; the notes under the results table give the density shift (R-192) |
+| E-037 | 50.2 | addition (2021) | data/errata/E-037.json → data/tables/ammunition-consumption.json; rules/logistics/20-ammunition-and-stores.md | infantry spends one Ammunition Point per TOE Strength Point used |
+| E-038 | 50.12 | correction (2021) | rules/logistics/20-ammunition-and-stores.md | a unit without ammunition surrenders only when assaulted, anti-armour or close; an Enemy ZOC or a barrage does not capture it (R-191) |
+| E-039 | 35.23 | correction (2021) | rules/air/10-aircraft-and-sgsus.md | the Commonwealth squadron holds 12 ready and 4 reserve aircraft to June 1941, not 15 and 5 (R-193) |

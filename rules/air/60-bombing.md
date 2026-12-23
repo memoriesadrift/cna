@@ -205,8 +205,11 @@ Commonwealth bombers on strategic missions, from Africa or Malta, may bomb a
 convoy within their range; from Africa, the distance is to one of the lane's
 listed cities plus on from there to the lane. Axis fighters based in North
 Africa never cover convoys; those based around the Mediterranean may cover
-any lane in range. The Commonwealth may send fighters on CAP or flak
-suppression over any lane in range, measured the same way.
+any lane in range. The Commonwealth may send fighters on CAP (from Malta) or
+flak suppression (from Malta or Africa) over any lane in range, measured the
+same way.
+
+::: ruling R-196 — Africa-based fighters fly no CAP for or against Axis convoys
 
 ::: spi 41.64 41.65
 
