@@ -200,7 +200,8 @@ unless a road or track joins the two hexes).
 
 ::: spi 10.22 10.23 10.24 10.25
 
-Entering an enemy ZOC costs no CP, but the unit must stop there and cannot
+A ZOC itself adds no CP cost to entering it (the hex and hexsides are paid for
+as usual, [movement](./40-movement.md)), but the unit must stop there and cannot
 leave until a later movement segment; leaving then costs the break-off price
 ([movement](./40-movement.md)). A unit may never move straight from one
 controlled hex into another, and may never *retreat* into one. The single
