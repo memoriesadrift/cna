@@ -1,0 +1,287 @@
+{
+ "id": "scenario:operation-brevity",
+ "name": "Operation Brevity",
+ "group": 1,
+ "sources": [
+  "page:operation-brevity",
+  "CNA1979:59.2"
+ ],
+ "notes": [
+  "Source: the one-page training scenario 'Operation Brevity' (15-16 May 1941), not the SPI rulebook. It was adapted from GDW's Operation Crusader (1974).",
+  "Land Game movement and combat only: of each Operations Stage only step G is played. No air or supply rules; every unit counts as fully supplied. The page does not mention breakdown or trucks: neither is played, and infantry moves on foot (set motorised_infantry to change that).",
+  "Strengths are each unit's own on its Order of Battle sheet (our reading of 'maximum TO/E strengths as given in the charts and tables books').",
+  "The page gives -11 cohesion beside I/8 Panzer in the force list and to the German reinforcements generally in the special rules: both reinforcing units take it.",
+  "The page names no first player and no initiative step: the Commonwealth, the attacker, is Player A in both stages. Weather is clear and nobody is held in reserve.",
+  "'North of Sidi Suleiman and West of Halfaya pass, inclusive' is read in hex numbers on Map C, whose first two digits grow northward and last two eastward (Sollum C4021 is east of Fort Capuzzo C4020 and south of Bardia C4321): row 37 (Sidi Suleiman, C3721) or higher and column 22 (Halfaya Pass, C3922) or lower. Nothing bounds it to the west but the map's edge.",
+  "Gabr Saleh is not named in data/map/places.json: C3714, a village in column 14 and in Sidi Suleiman's row, is probably it, but the map scan cannot confirm that.",
+  "The page's '11/20 Regt', '1/75 Artillery' and '15/200' are read as II/20 Infantry Bn, I/75 Artillery Bn and the 15th Motorcycle (Kradschutzen) Bn.",
+  "Control of an empty victory hex stays with the last side to occupy it; the Axis holds all four at the start."
+ ],
+ "start": {
+  "game_turn": 32,
+  "opstage": 1
+ },
+ "end": {
+  "game_turn": 32,
+  "opstage": 2
+ },
+ "initiative": {
+  "side": "cw",
+  "through": {
+   "game_turn": 32,
+   "opstage": 2
+  }
+ },
+ "sequence": {
+  "phases": [
+   "movement-combat"
+  ],
+  "player_a": "cw",
+  "scheduled_arrivals": false
+ },
+ "modules_off": [
+  "abstract_supply",
+  "breakdown",
+  "fleet",
+  "patrols",
+  "dummy_tanks",
+  "halftracks",
+  "unattached_motorisation"
+ ],
+ "playable_sheets": [
+  "C"
+ ],
+ "motorised_infantry": false,
+ "victory": {
+  "kind": "control",
+  "control": {
+   "hexes": [
+    "C4321",
+    "C4021",
+    "C4020",
+    "C3922"
+   ],
+   "initial": "axis",
+   "counted": "cw",
+   "levels": [
+    {
+     "min": 4,
+     "level": "decisive"
+    },
+    {
+     "min": 3,
+     "level": "tactical"
+    },
+    {
+     "min": 2,
+     "level": "marginal"
+    }
+   ],
+   "otherwise": {
+    "side": "axis",
+    "level": "victory"
+   }
+  }
+ },
+ "sides": {
+  "axis": {
+   "deployments": [
+    {
+     "placement": {
+      "hexes": [
+       "C4321"
+      ]
+     },
+     "units": [
+      {
+       "unit": "unit:it:ii-62-bn"
+      }
+     ],
+     "notes": [
+      "II/62 sets up in Bardia."
+     ]
+    },
+    {
+     "placement": {
+      "bounds": {
+       "sheet": "C",
+       "min_row": 37,
+       "max_col": 22
+      },
+      "stacked_with": "friendly-unit"
+     },
+     "units": [
+      {
+       "unit": "unit:it:i-62-bn"
+      }
+     ],
+     "notes": [
+      "'Anywhere with Axis forces': in the set-up area, in a hex with another Axis unit."
+     ]
+    },
+    {
+     "placement": {
+      "bounds": {
+       "sheet": "C",
+       "min_row": 37,
+       "max_col": 22
+      }
+     },
+     "units": [
+      {
+       "unit": "unit:it:ii-20-infantry-bn"
+      },
+      {
+       "unit": "unit:it:57th-artillery-regt"
+      },
+      {
+       "unit": "unit:de:ii-5-pz-bn"
+      },
+      {
+       "unit": "unit:de:3-aufkl-bn"
+      },
+      {
+       "unit": "unit:de:i-75-arty-bn"
+      },
+      {
+       "unit": "unit:de:33-aufkl-bn"
+      },
+      {
+       "unit": "unit:de:15-krad-bn"
+      }
+     ]
+    }
+   ],
+   "arrivals": [
+    {
+     "at": {
+      "game_turn": 32,
+      "opstage": 2
+     },
+     "units": [
+      "unit:de:i-8-pz-bn",
+      "unit:de:33-pzjg-bn"
+     ],
+     "placement": {
+      "bounds": {
+       "sheet": "C",
+       "min_row": 37,
+       "min_col": 14,
+       "max_col": 14
+      }
+     },
+     "cohesion": -11,
+     "notes": [
+      "Anywhere in column 14 from Gabr Saleh (row 37) to the coast, inclusive; the owner chooses as they land."
+     ]
+    }
+   ],
+   "must_occupy": [
+    "C3922",
+    "C4021",
+    "C4020"
+   ],
+   "special": [
+    "At least one unit must set up in each of Halfaya Pass, Sollum and Fort Capuzzo."
+   ]
+  },
+  "cw": {
+   "deployments": [
+    {
+     "placement": {
+      "hexes": [
+       "C3521"
+      ]
+     },
+     "units": [
+      {
+       "unit": "unit:cw:7th-armored-bde-hq",
+       "alone": true
+      },
+      {
+       "unit": "unit:cw:2-rtr"
+      },
+      {
+       "unit": "unit:cw:4-rha"
+      },
+      {
+       "unit": "unit:cw:3-rha"
+      },
+      {
+       "unit": "unit:cw:11-hus"
+      },
+      {
+       "unit": "unit:cw:6-auscav"
+      }
+     ],
+     "notes": [
+      "7th Armoured Brigade; 11th Hussars from the 7th Support Group, the 6th Australian Cavalry from the 6th Australian Division."
+     ]
+    },
+    {
+     "placement": {
+      "hexes": [
+       "C3723"
+      ]
+     },
+     "units": [
+      {
+       "unit": "unit:cw:22-gds",
+       "alone": true
+      },
+      {
+       "unit": "unit:cw:3-cldgds"
+      },
+      {
+       "unit": "unit:cw:2-sctgds"
+      },
+      {
+       "unit": "unit:cw:4-rtr"
+      },
+      {
+       "unit": "unit:cw:1-dur-lt"
+      }
+     ],
+     "notes": [
+      "22nd Guards Brigade, attached to 7th Armoured Division."
+     ]
+    },
+    {
+     "placement": {
+      "hexes": [
+       "C3824"
+      ]
+     },
+     "units": [
+      {
+       "unit": "unit:cw:8-fld"
+      },
+      {
+       "unit": "unit:cw:2-rflbde"
+      }
+     ],
+     "notes": [
+      "Coast Group."
+     ]
+    },
+    {
+     "placement": {
+      "hexes": [
+       "C3521",
+       "C3723",
+       "C3824"
+      ]
+     },
+     "units": [
+      {
+       "unit": "unit:cw:2-3-aus-at"
+      }
+     ],
+     "notes": [
+      "'Place with any Allied units': in one of the three groups' hexes."
+     ]
+    }
+   ]
+  }
+ }
+}
