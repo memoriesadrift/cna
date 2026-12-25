@@ -1,0 +1,28 @@
+{
+  "id": "E-037",
+  "table": "ammunition-consumption",
+  "affects": [
+    "50.2"
+  ],
+  "sources": [
+    "CNA1979:50.2"
+  ],
+  "summary": "July 2021 integrated edition, 50.2: infantry spends one Ammunition Point for each TOE Strength Point used (the chart names only the classes that pay two for close assault)",
+  "patches": [
+    {
+      "op": "add",
+      "path": "/rows/3",
+      "value": {
+        "mode": "played",
+        "action": "close-assault",
+        "applies_to": [
+          "infantry"
+        ],
+        "ammo": 1,
+        "sources": [
+          "CNA1979:50.2"
+        ]
+      }
+    }
+  ]
+}

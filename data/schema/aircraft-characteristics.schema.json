@@ -29,6 +29,7 @@
           "range": {"$ref": "#/$defs/cell"},
           "tac_air": {"$ref": "#/$defs/cell"},
           "maneuver": {"$ref": "#/$defs/cell"},
+          "maneuver_day": {"type": "integer", "description": "Maneuver on missions flown by day, where errata give one that differs from maneuver (then the night value)"},
           "bomb": {"$ref": "#/$defs/cell"},
           "fuel": {"$ref": "#/$defs/cell"},
           "missions": {"type": "object", "additionalProperties": false,

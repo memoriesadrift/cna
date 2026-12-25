@@ -20,6 +20,8 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 ## [Movement](./40-movement.md)
 
 - **E-031** — 8.37: footnote 4 (Alexandria and Cairo are level-three fortifications) belongs to Major City, not Swamp; a track does not cost 1 CP — it halves the hex terrain's cost, as footnote 8 says
+- **E-041** — 8.73: units travelling by rail earn no reorganisation points that stage
+- **E-040** — 8.86: units newly landed at Tunis or Tripoli are free to leave that box at once
 - [R-004](../rulings/R-004.md) — a formation mixing foot and vehicle elements pays the dearer terrain cost and obeys both sets of prohibitions
 - [R-117](../rulings/R-117.md) — a swamp hex entered along a constructed railroad costs the road rate
 - [R-002](../rulings/R-002.md) — road and track stubs that run into a hex without leading anywhere are ignored
@@ -148,25 +150,45 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Air Game — aircraft and squadrons](./air/10-aircraft-and-sgsus.md)
 
+- **E-055** — 4.44: Cant Z. 506B range 110; no D for the Bf 109E; the Bf 110 fighter has maneuver 32 by night and 30 by day
+- **E-039** — 35.23: the Commonwealth squadron to June 1941 holds 12 ready and 4 reserve aircraft
 - [R-169](../rulings/R-169.md) — set-up and schedule aircraft the chart has no row for
 - [R-173](../rulings/R-173.md) — SGSU upkeep with the Air Game and abstract logistics
-- [R-116](../rulings/R-116.md) — Commonwealth squadron size before July 1941
+- [R-193](../rulings/R-193.md) — Commonwealth squadrons hold 12 ready and 4 reserve to June 1941
 
 ## [Air Game — flight and maintenance](./air/30-flight-and-maintenance.md)
 
+- **E-042** — 37.31: air facilities in major cities are immune to adjacent enemy units; their aircraft may always fly
 - [R-168](../rulings/R-168.md) — off-map air distances: shortest path through the charted points; P closes the country nearer the barred place
 - [R-112](../rulings/R-112.md) — whether the refit additions follow the aircraft's nation or the SGSU's
 - [R-174](../rulings/R-174.md) — refit and repair costs with the Air Game and abstract logistics
 
+## [Air Game — missions](./air/40-missions.md)
+
+- **E-043** — 42.47: airdropped units are considered to have used 5 CP already
+
 ## [Air Game — fighters](./air/50-fighters.md)
 
+- **E-044** — 40.27: a mission may be intercepted repeatedly, each time in a different hex
 - [R-115](../rulings/R-115.md) — no rating-5 pilots
+- [R-196](../rulings/R-196.md) — Africa-based fighters fly no CAP for or against Axis convoys
+- [R-195](../rulings/R-195.md) — flak may not fire at fighters flying flak suppression
 - [R-111](../rulings/R-111.md) — printed map flak is heavy
+- [R-197](../rulings/R-197.md) — the Bf 110 has maneuver 30 by day, without 40.92's further 4
+
+## [Air Game — bombing](./air/60-bombing.md)
+
+- **E-045** — 41.31: the major-city restriction does not apply to fortification counters
+- **E-046** — 41.35: round upwards when counting trucks lost with a supply dump
+- **E-056** — 41.5: the barrage-point columns run in pairs up to 19–20, then 21 or more; the flak target is flak destruction
+- **E-047** — 41.65: when the convoy missions are completed all shipments are considered landed
+- [R-196](../rulings/R-196.md) — Africa-based fighters fly no CAP for or against Axis convoys
 
 ## [Air Game — air combat and flak](./air/70-air-combat-and-flak.md)
 
+- **E-036** — 46.4: the Flak Adjustment Chart is in error, and the notes under the results table give the density shift
 - [R-174](../rulings/R-174.md) — refit and repair costs with the Air Game and abstract logistics
-- [R-113](../rulings/R-113.md) — which density shift applies to flak
+- [R-192](../rulings/R-192.md) — the flak density shift follows the results table's notes, not the Flak Adjustment Chart
 
 ## [Air Game — the Mediterranean bases and Malta](./air/80-mediterranean-and-malta.md)
 
@@ -190,6 +212,9 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Fuel](./logistics/10-fuel.md)
 
+- **E-048** — 49.13, 49.18: the fuel consumption rate of trucks and reconnaissance/armoured-car units is 1
+- **E-049** — 49.14: units may draw from a source in the hex and move beyond their capacity if the segment's fuel has been spent
+- **E-050** — 49.4: units without fuel may not assault, defend at normal strength, and unfuelled defending tanks give the attacker two columns
 - [R-043](../rulings/R-043.md) — capacity counts a part-block of CPA as a whole block
 - [R-041](../rulings/R-041.md) — part-blocks of five CP are rounded up for each Movement Segment's draw
 - [R-040](../rulings/R-040.md) — the per-turn loss reaches fuel in tanks; the hot-weather loss does not
@@ -198,8 +223,10 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Ammunition and stores](./logistics/20-ammunition-and-stores.md)
 
+- **E-038** — 50.12: a unit without ammunition surrenders only when assaulted (anti-armour or close), not for being barraged or in an Enemy ZOC
+- **E-037** — 50.2: infantry spends one Ammunition Point for each TOE Strength Point used
 - [R-013](../rulings/R-013.md) — pinned units spend no ammunition in a close assault
-- [R-050](../rulings/R-050.md) — out of ammunition means none in the unit or its hex; surrender on being attacked or at the end of an Enemy phase in an Enemy ZOC
+- [R-191](../rulings/R-191.md) — out of ammunition means none in the unit or its hex; only an assault makes it surrender
 - [R-051](../rulings/R-051.md) — every captured or recaptured share, ammunition or stores, rounds up
 - [R-053](../rulings/R-053.md) — prisoners pay at the start of every Operations Stage; a part-group of five rounds up
 - [R-052](../rulings/R-052.md) — attrition falls at the end of each even unfed turn, per unit, on infantry-type points, rounded to nearest (0 means no loss)
@@ -230,13 +257,17 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 
 ## [Ports and shipping](./logistics/50-ports-and-shipping.md)
 
+- **E-051** — 55.3: in Game-Turns at convoy level G, tonnage over the ports' usual limit may come in at Tripoli
+- **E-054** — 56.29: an optional rule for rerouting the convoy level letters
+- **E-052** — 56.25: arriving tonnage may be allocated to any Operations Stage of the turn unless already designated elsewhere
+- **E-053** — 56.31: Axis coastal ships cover four of the Tripoli–Tunis boxes each Stage
 - [R-081](../rulings/R-081.md) — a port is major if the chart gives it an incoming stacking-point figure above zero
 - [R-027](../rulings/R-027.md) — Tobruk's maximum level is the chart's 5; the campaigns start it at 2, not the printed 7
 - [R-080](../rulings/R-080.md) — port capacity is per Operations Stage; Strategic Phase arrivals count against the stage they land in
 - [R-082](../rulings/R-082.md) — the San Giorgio's three levels count as blocking and are cleared by engineers
 - [R-083](../rulings/R-083.md) — Tobruk's blocking and clearing costs stand as printed
 - [R-025](../rulings/R-025.md) — Axis coastal ship counters sail in the Truck Convoy Phase; Commonwealth port-to-port transfers stay in the Tactical Shipping Segment
-- [R-026](../rulings/R-026.md) — unlimited supply is in Cairo; the Italian campaign adds Alexandria
+- [R-190](../rulings/R-190.md) — unlimited supply is in Cairo and Alexandria
 - [V-001](../rulings/V-001.md) — the San Giorgio as a live gun battery that never reduces Tobruk's efficiency (NJHarman)
 
 ## [Abstract air](./logistics/60-abstract-air.md)
@@ -254,7 +285,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 - [R-189](../rulings/R-189.md) — a set-up stack over the ceiling may stay but may not grow
 - [R-096](../rulings/R-096.md) — the set-up overrides the OA arrival column
 - [R-162](../rulings/R-162.md) — works placed at the start are not construction
-- [R-163](../rulings/R-163.md) — what units hold at the start of a Logistics Game
+- [R-194](../rulings/R-194.md) — what units hold at the start of a Logistics Game
 - [V-006](../rulings/V-006.md) — maintenance allowed in the first Operations Stage
 
 ## [Group One — the Italians](./scenarios/10-the-italians.md)
@@ -342,7 +373,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 | [R-023](../rulings/R-023.md) | accepted | 15.79 |
 | [R-024](../rulings/R-024.md) | accepted | 17.4 |
 | [R-025](../rulings/R-025.md) | accepted | 48.0, 56.32 |
-| [R-026](../rulings/R-026.md) | accepted | 57.0, 60.44 |
+| [R-026](../rulings/R-026.md) | superseded | 57.0, 60.44 |
 | [R-027](../rulings/R-027.md) | accepted | 55.12, 55.25, 55.3, 60.7, 61.6 |
 | [R-030](../rulings/R-030.md) | accepted | 48.0 |
 | [R-031](../rulings/R-031.md) | accepted | 48.0 |
@@ -351,7 +382,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 | [R-041](../rulings/R-041.md) | accepted | 49.13, 49.15, 49.16 |
 | [R-042](../rulings/R-042.md) | accepted | 49.3, 29.3 |
 | [R-043](../rulings/R-043.md) | accepted | 49.13, 49.14 |
-| [R-050](../rulings/R-050.md) | accepted | 50.0, 50.12, 50.15 |
+| [R-050](../rulings/R-050.md) | superseded | 50.0, 50.12, 50.15 |
 | [R-051](../rulings/R-051.md) | accepted | 50.16, 51.16 |
 | [R-052](../rulings/R-052.md) | accepted | 51.21, 51.22 |
 | [R-053](../rulings/R-053.md) | accepted | 51.0, 51.12, 51.17, 28.15 |
@@ -389,10 +420,10 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 | [R-110](../rulings/R-110.md) | accepted | 60.81, 60.92, 32.16 |
 | [R-111](../rulings/R-111.md) | accepted | 40.74, 46.1 |
 | [R-112](../rulings/R-112.md) | accepted | 38.35, 38.38 |
-| [R-113](../rulings/R-113.md) | accepted | 46.3, 46.4 |
+| [R-113](../rulings/R-113.md) | superseded | 46.3, 46.4 |
 | [R-114](../rulings/R-114.md) | accepted | 47.0, 32.81, 32.82, 32.83, 32.84 |
 | [R-115](../rulings/R-115.md) | accepted | 40.15, 34.83, 34.88, 34.89 |
-| [R-116](../rulings/R-116.md) | accepted | 35.23 |
+| [R-116](../rulings/R-116.md) | superseded | 35.23 |
 | [R-117](../rulings/R-117.md) | accepted | 8.37, 8.33, 8.47 |
 | [R-118](../rulings/R-118.md) | accepted | 10.36, 6.2, 8.31 |
 | [R-119](../rulings/R-119.md) | accepted | 32.13, 32.16, 32.18, 10.26, 60.81, 60.92 |
@@ -439,7 +470,7 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 | [R-160](../rulings/R-160.md) | accepted | 61.72, 59.63, 59.66 |
 | [R-161](../rulings/R-161.md) | accepted | 63.75, 61.6 |
 | [R-162](../rulings/R-162.md) | accepted | 24.36, 24.44, 61.6, 63.75, 63.76, 63.77 |
-| [R-163](../rulings/R-163.md) | accepted | 59.5, 49.14, 50.17 |
+| [R-163](../rulings/R-163.md) | superseded | 59.5, 49.14, 50.17 |
 | [R-164](../rulings/R-164.md) | accepted | 3.5, 10.11, 10.15, 10.29, 12.22, 19.62, 21.42 |
 | [R-165](../rulings/R-165.md) | accepted | 44.13, 44.14, 60.46, 61.34, 62.36 |
 | [R-166](../rulings/R-166.md) | accepted | 62.5, 52.24 |
@@ -465,6 +496,14 @@ do not adopt (`V-nnn`, also in `rulings/`). Generated from the `::: errata`,
 | [R-187](../rulings/R-187.md) | accepted | 61.8 |
 | [R-188](../rulings/R-188.md) | accepted | 3.62, 12.23, 16.42, 16.45 |
 | [R-189](../rulings/R-189.md) | accepted | 9.14, 59.65 |
+| [R-190](../rulings/R-190.md) | accepted | 57.0, 60.44, 61.36, 63.35 |
+| [R-191](../rulings/R-191.md) | accepted | 50.0, 50.12, 50.15 |
+| [R-192](../rulings/R-192.md) | accepted | 46.3, 46.4 |
+| [R-193](../rulings/R-193.md) | accepted | 35.23 |
+| [R-194](../rulings/R-194.md) | accepted | 59.5, 49.13, 49.14, 50.17, 50.2 |
+| [R-195](../rulings/R-195.md) | accepted | 40.72, 46.24 |
+| [R-196](../rulings/R-196.md) | accepted | 40.24, 41.63 |
+| [R-197](../rulings/R-197.md) | accepted | 4.44, 40.92 |
 
 ## Variants register
 

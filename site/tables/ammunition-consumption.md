@@ -10,6 +10,10 @@ aside: false
 
 Used in [Ammunition and stores](/rules/logistics/20-ammunition-and-stores).
 
+::: tip Errata applied
+- **E-037** — July 2021 integrated edition, 50.2: infantry spends one Ammunition Point for each TOE Strength Point used (the chart names only the classes that pay two for close assault)
+:::
+
 ## Table
 
 | Mode | Action | Ammo | Applies to |
@@ -17,6 +21,7 @@ Used in [Ammunition and stores](/rules/logistics/20-ammunition-and-stores).
 | played | barrage | 4 | — |
 | played | anti armour | 3 | — |
 | played | close assault | 2 | <span class="wrap">armor class, gun class, mg infantry, heavy weapons infantry</span> |
+| played <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-037">E-037</a> | close assault <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-037">E-037</a> | 1 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-037">E-037</a> | infantry <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-037">E-037</a> |
 | played | anti air | 2 | — |
 | played | rearm squadron tacair | 1 | — |
 | played | rearm plane bombs torpedoes mines | 1 | — |

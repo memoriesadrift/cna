@@ -348,7 +348,7 @@ A qualified **instruction battalion** must share the hex each stage: a combat
 battalion already at its assigned basic morale, of a matching arm — an
 infantry-type battalion for infantry divisions or brigades, a tank battalion
 for any unit that includes tanks. An instruction battalion must be at least one
-quarter of its assigned TOE strength, does not count against stacking, and may
+third of its assigned TOE strength, does not count against stacking, and may
 train as many units as can stack in the hex. Training is optional: a unit may
 fight at its lower rating and be withdrawn to train later, but only training
 ever raises basic morale permanently. Training areas (Commonwealth and Axis)

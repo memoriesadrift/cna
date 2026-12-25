@@ -109,6 +109,13 @@ reserves it holds.
 
 ::: spi 37.3 37.31 37.32 37.33 37.34 37.35
 
+**Major cities are safe.** Aircraft at a facility in a major city may always
+fly any mission, even with an enemy unit adjacent, and an enemy moving
+adjacent has no effect on the facility. What follows therefore applies only to
+facilities outside major cities.
+
+::: errata E-042 — 37.31: air facilities in major cities are immune to adjacent enemy units; their aircraft may always fly
+
 When an enemy land combat unit moves next to a friendly air facility with
 readied aircraft on the ground, and those aircraft risk being destroyed or
 captured, they may try to escape by an **emergency flight**, a transfer

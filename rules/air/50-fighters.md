@@ -88,6 +88,8 @@ against Axis naval convoys; Commonwealth aircraft on Malta may fly CAP only
 against Axis convoys; the Axis may cover its convoys with CAP from bases in
 Italy, Sicily and Crete. An aircraft on CAP flies no other mission that stage.
 
+::: ruling R-196 — Africa-based fighters fly no CAP for or against Axis convoys
+
 ::: spi 40.25 40.26
 
 **Offensive or defensive.** Suppose Axis bombers raid Benghazi with
@@ -106,7 +108,11 @@ before numbers are revealed, the owner of an offensive CAP may demand an
 enemy mission's path of flight. If it crosses his fighters' hex or
 air ZOC he may intercept it there: air-to-air combat follows, and survivors
 fly on to their mission. Offensive CAP may intercept one mission per
-Operations Stage.
+Operations Stage. One mission, however, may be intercepted several times on
+its way: by one CAP, then after flying on by another, and so on, provided each
+interception is in a different hex.
+
+::: errata E-044 — 40.27: a mission may be intercepted repeatedly, each time in a different hex
 
 ## Scramble
 
@@ -225,8 +231,10 @@ armour **one left** at level 2.
 
 Fighters may draw enemy flak away from the other aircraft. Flak suppression
 is a mission flown after air-to-air combat and before flak fires. It
-destroys nothing on either side; flak not suppressed may fire at any
-aircraft over the hex, the suppressing fighters included.
+destroys nothing on either side; flak not suppressed may fire at the other
+aircraft over the hex, but never at the suppressing fighters.
+
+::: ruling R-195 — flak may not fire at fighters flying flak suppression
 
 ::: spi 40.74 40.75 40.76
 
@@ -253,8 +261,11 @@ combined mission (39.2) can suppress and bomb.
 
 Night fighters (marked on the characteristics charts) are fighters in every
 way, but may also scramble against a night bombing mission, adding **2** to
-the scramble die. The Blenheim IVF, Bf 110 and Ju 88C lose **4** maneuver
-by day.
+the scramble die. The Blenheim IVF and Ju 88C lose **4** maneuver by day.
+The Bf 110 fighter instead has maneuver **30** by day and its chart 32 at
+night.
+
+::: ruling R-197 — the Bf 110 has maneuver 30 by day, without 40.92's further 4
 
 ::: spi 40.93 40.94
 

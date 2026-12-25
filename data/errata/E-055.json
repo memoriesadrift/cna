@@ -1,0 +1,28 @@
+{
+  "id": "E-055",
+  "table": "aircraft-characteristics",
+  "affects": [
+    "4.44"
+  ],
+  "sources": [
+    "CNA1979:4.44"
+  ],
+  "summary": "July 2021 integrated edition, 4.44b and 4.44c: the Cant Z. 506B has a range of 110; the Bf 109E has no D mission capability; the Bf 110 fighter has its maneuver of 32 only on night missions and 30 otherwise (R-197)",
+  "patches": [
+    {
+      "op": "replace",
+      "path": "/rows/82/range",
+      "value": 110
+    },
+    {
+      "op": "replace",
+      "path": "/rows/88/missions/D",
+      "value": null
+    },
+    {
+      "op": "add",
+      "path": "/rows/91/maneuver_day",
+      "value": 30
+    }
+  ]
+}

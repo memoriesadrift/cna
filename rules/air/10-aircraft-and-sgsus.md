@@ -47,6 +47,8 @@ name printed without a mark takes the mark in service at that date
 (Crusader's Beaufighters are Mk. IFs, the March 1941 Wellingtons Mk. Is),
 and The Last Chance's Crete Ju 88s are Ju 88D bombers.
 
+::: errata E-055 — 4.44: Cant Z. 506B range 110; no D for the Bf 109E; the Bf 110 fighter has maneuver 32 by night and 30 by day
+
 ::: spi 34.11 34.12
 
 - **Range**, in hexes: how far the aircraft may fly *out* to its mission
@@ -327,14 +329,15 @@ ready to fly, and may hold a further **reserve** of a third as many:
 |---|---|---|---|
 | Italian squadriglia | 9 | 3 | 12 |
 | German Staffel | 12 | 4 | 16 |
-| Commonwealth, to June 1941 | 15 | 5 | 20 |
+| Commonwealth, to June 1941 | 12 | 4 | 16 |
 | Commonwealth, from July 1941 | 18 | 6 | 24 |
 
-The Squadron Capacity Chart prints the Commonwealth rows differently
-(12/4/16 for 1940–41, 18/6/24 for 1942–43); the rules text, as
-above, governs.
+The Squadron Capacity Chart gives the same two sizes under other year labels
+(1940–41 and 1942–43); the text's date, July 1941, governs the change.
 
-::: ruling R-116 — Commonwealth squadron size before July 1941
+::: errata E-039 — 35.23: the Commonwealth squadron to June 1941 holds 12 ready and 4 reserve aircraft
+
+::: ruling R-193 — Commonwealth squadrons hold 12 ready and 4 reserve to June 1941
 
 Reserve aircraft may be readied and armed, but fly only to make up for
 ready aircraft that were not readied: never while the full ready capacity is

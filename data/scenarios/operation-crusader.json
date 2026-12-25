@@ -1141,7 +1141,8 @@
    "special": [
     "German tank TOE (62.42): I/8 has 4 PzII, 2 PzIII(E), 5 PzIII(H), 2 PzIV(D); II/8 has 4 PzII, 3 PzIII(E), 5 PzIII(H), 4 PzIV(E); I/5 has 3 PzII, 7 PzIII(H), 1 PzIV(D); II/5 has 3 PzII, 6 PzIII(H), 2 PzIV(E).",
     "Italian tank TOE (62.42): VII(M), VIII(M), IX(M) and LII(M) have 6 M13/40 each; III(M) has 5 M13/40; I(L) and II(L) have 5 CV33 each. The many other Italian light tanks are already counted in other units' strengths.",
-    "I(L) and II(L) get tanks in 62.42 but are not placed in 62.41; needs a ruling."
+    "I(L) and II(L) get tanks in 62.42 but are not placed in 62.41; needs a ruling.",
+    "The German Mobile Tank Recovery Squadron (22.6) starts in Benghazi (62.41). It has no counter in the OA data."
    ]
   },
   "cw": {
@@ -2181,7 +2182,8 @@
     "Tank TOE (62.32): 1 RTR 4 Mk VI light; 4 RTR 10 Matilda; 7 RTR 4 Matilda; 8 RTR 10 Valentine; 42 RTR 3 Matilda; 8th Hussars, 3 RTR and 5 RTR 10 Stuart each; 7th Hussars 4 Crusader I, 3 A13, 4 A10; 6 RTR 10 Crusader I; 2nd (RG) Hussars and 4 CLY 9 Crusader I and 1 A10 each.",
     "42 RTR gains 7 more Matilda TOE points in Game-Turn 58 OpStage 1 if it does not move in the opening OpStage; otherwise in Game-Turn 58 OpStage 2 (62.32).",
     "Broken down in the Alexandria repair shops (62.32): 3 Crusader I, 15 Crusader II, 18 Stuart, 7 Matilda and 8 Valentine TOE points; repair on them cannot begin before the scenario's second OpStage.",
-    "The 42 RTR is printed under 1st Army Tank Bde; 1 RTR, 4 RTR and 7 RTR are marked as of the 32nd Army Tank Bde ('32nd Army, Bde 12' read as such)."
+    "The 42 RTR is printed under 1st Army Tank Bde; 1 RTR, 4 RTR and 7 RTR are marked as of the 32nd Army Tank Bde ('32nd Army, Bde 12' read as such).",
+    "The three Commonwealth Tank Delivery Squadrons (22.6) start in Cairo (62.31). They have no counters in the OA data."
    ],
    "broken_down": [
     {

@@ -1,6 +1,8 @@
 # Errata index
 
-Every SPI September 1979 errata item we have applied gets an `E-nnn` id,
+Items E-001 to E-035 are from the SPI September 1979 errata; E-036 onwards are
+corrections, clarifications and additions printed in the July 2021 integrated
+edition (marked "2021"). Every errata item we have applied gets an `E-nnn` id,
 sequential, never reused. Items that change a **table value** also get an
 overlay file `E-nnn.json` in this directory; items that only change **prose**
 are annotated in the rules file with `::: errata E-nnn — paraphrase` and
@@ -43,3 +45,24 @@ listed here alone.
 | E-033 | 8.71 | clarification | rules/logistics/40-trucks-and-dumps.md | the Axis may use the rail lines under §54.4, which was added just before printing |
 | E-034 | 60.45 | correction | rules/scenarios/10-the-italians.md | only the first paragraph of the case (the fleet's total, its deployment by the Fleet Schedule, no movement before Game-Turn 2) is correct; the lists of ships by port that follow are ignored |
 | E-035 | 4.43 | addition | data/errata/E-035.json → data/tables/reinforcement-schedule.json; rules/70-organisation.md | two Commonwealth schedule entries were left out: the 42nd RTR arrives at 28/2 with 4 medium trucks, and the 32nd Army Tank Brigade withdraws at 64/2 (Tpt 20/15), the withdrawal the 76/2 return refers to |
+| E-036 | 46.4 | correction (2021) | data/errata/E-036.json → data/tables/anti-aircraft-results.json; rules/air/70-air-combat-and-flak.md | the Flak Adjustment Chart is in error, and the notes under the results table give the density shift (R-192) |
+| E-037 | 50.2 | addition (2021) | data/errata/E-037.json → data/tables/ammunition-consumption.json; rules/logistics/20-ammunition-and-stores.md | infantry spends one Ammunition Point per TOE Strength Point used |
+| E-038 | 50.12 | correction (2021) | rules/logistics/20-ammunition-and-stores.md | a unit without ammunition surrenders only when assaulted, anti-armour or close; an Enemy ZOC or a barrage does not capture it (R-191) |
+| E-039 | 35.23 | correction (2021) | rules/air/10-aircraft-and-sgsus.md | the Commonwealth squadron holds 12 ready and 4 reserve aircraft to June 1941, not 15 and 5 (R-193) |
+| E-040 | 8.86 | correction (2021) | rules/40-movement.md | arrivals in Tunis or Tripoli may move from the box in their arrival stage |
+| E-041 | 8.73 | addition (2021) | rules/40-movement.md | units travelling by rail earn no reorganisation points that stage |
+| E-042 | 37.31, 39.11 | clarification (2021) | rules/air/30-flight-and-maintenance.md, rules/air/40-missions.md | facilities in major cities are immune to adjacent enemy units; their aircraft may always fly |
+| E-043 | 42.47 | addition (2021) | rules/air/40-missions.md | airdropped units are considered to have used 5 CP |
+| E-044 | 40.27 | clarification (2021) | rules/air/50-fighters.md | a mission may be intercepted more than once, each time in a different hex |
+| E-045 | 41.31 | clarification (2021) | rules/air/60-bombing.md | the major-city restriction does not apply to fortification counters |
+| E-046 | 41.35 | clarification (2021) | rules/air/60-bombing.md, rules/air/90-abstract-logistics.md | round trucks lost with a supply dump upwards |
+| E-047 | 41.65 | clarification (2021) | rules/air/60-bombing.md | once the convoy missions are completed all shipments are landed |
+| E-048 | 49.13, 49.18 | addition (2021) | rules/logistics/10-fuel.md | trucks and reconnaissance/armoured cars consume fuel at rate 1 |
+| E-049 | 49.14 | clarification (2021) | rules/logistics/10-fuel.md | fuel capacity is not a strict limit on movement |
+| E-050 | 49.4 | addition (2021) | rules/logistics/10-fuel.md | what unfuelled motorised and tank-type units may do |
+| E-051 | 55.3 | clarification (2021) | rules/logistics/50-ports-and-shipping.md | at convoy level G any excess over port limits may come in at Tripoli |
+| E-052 | 56.25 | clarification (2021) | rules/logistics/50-ports-and-shipping.md | arriving tonnage may be allocated to any OpStage of the turn |
+| E-053 | 56.31 | addition (2021) | rules/logistics/50-ports-and-shipping.md | coastal ships cover four of the Tripoli–Tunis boxes each Stage |
+| E-054 | 56.29 | addition (2021) | rules/logistics/50-ports-and-shipping.md | optional rerouting of convoy level letters |
+| E-055 | 4.44 | correction and addition (2021) | data/errata/E-055.json → data/tables/aircraft-characteristics.json; rules/air/10-aircraft-and-sgsus.md | Cant Z. 506B range 110; no D capability for the Bf 109E; Bf 110 fighter maneuver 32 by night, 30 by day |
+| E-056 | 41.5 | correction (2021) | data/errata/E-056.json → data/tables/air-bombardment.json; rules/air/60-bombing.md | barrage-point headings realigned, the last column 21+; Flak Suppression reads Flak Destruction |

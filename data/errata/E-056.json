@@ -1,0 +1,82 @@
+{
+  "id": "E-056",
+  "table": "air-bombardment",
+  "affects": [
+    "41.5"
+  ],
+  "sources": [
+    "CNA1979:41.5"
+  ],
+  "summary": "July 2021 integrated edition, 41.5: every column of the barrage-points heading holds two numbers (7-8, 9-10, and so on up to 19-20), moving one column right, with the last column 21 or more; the Flak Suppression target reads Flak Destruction",
+  "patches": [
+    {
+      "op": "replace",
+      "path": "/columns/3/barrage",
+      "value": {
+        "from": 7,
+        "to": 8
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/columns/4/barrage",
+      "value": {
+        "from": 9,
+        "to": 10
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/columns/5/barrage",
+      "value": {
+        "from": 11,
+        "to": 12
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/columns/6/barrage",
+      "value": {
+        "from": 13,
+        "to": 14
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/columns/7/barrage",
+      "value": {
+        "from": 15,
+        "to": 16
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/columns/8/barrage",
+      "value": {
+        "from": 17,
+        "to": 18
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/columns/9/barrage",
+      "value": {
+        "from": 19,
+        "to": 20
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/columns/10/barrage",
+      "value": {
+        "from": 21,
+        "to": null
+      }
+    },
+    {
+      "op": "replace",
+      "path": "/groups/5/targets/1",
+      "value": "flak-destruction"
+    }
+  ]
+}

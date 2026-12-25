@@ -10,6 +10,10 @@ aside: false
 
 Used in [Air Game — bombing](/rules/air/60-bombing).
 
+::: tip Errata applied
+- **E-056** — July 2021 integrated edition, 41.5: every column of the barrage-points heading holds two numbers (7-8, 9-10, and so on up to 19-20), moving one column right, with the last column 21 or more; the Flak Suppression target reads Flak Destruction
+:::
+
 ## Groups
 
 ### air facility port · levels
@@ -77,7 +81,7 @@ Used in [Air Game — bombing](/rules/air/60-bombing).
 
 ### units · number
 
-- **Targets:** <span class="wrap">trucks, flak suppression, combat units, commonwealth fleet</span>
+- **Targets:** <span class="wrap">trucks, flak destruction, combat units, commonwealth fleet</span> <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a>
 
 #### Table
 
@@ -116,14 +120,14 @@ Used in [Air Game — bombing](/rules/air/60-bombing).
 | 1–20 | 1–5 | 1–2 |
 | 21–40 | 6–12 | 3–4 |
 | 41–80 | 13–24 | 5–6 |
-| 81–120 | 25–50 | 7–10 |
-| 121–160 | 51–80 | 11–12 |
-| 161–200 | 81–120 | 13–14 |
-| 201–260 | 121–160 | 15–16 |
-| 261–320 | 161–210 | 17–18 |
-| 321–390 | 211–270 | 19–20 |
-| 391–470 | 271–340 | 1+ |
-| 471+ | 341+ | — |
+| 81–120 | 25–50 | 7–8 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a> |
+| 121–160 | 51–80 | 9–10 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a> |
+| 161–200 | 81–120 | 11–12 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a> |
+| 201–260 | 121–160 | 13–14 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a> |
+| 261–320 | 161–210 | 15–16 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a> |
+| 321–390 | 211–270 | 17–18 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a> |
+| 391–470 | 271–340 | 19–20 <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a> |
+| 471+ | 341+ | 21+ <a class="errata-mark" href="/data/errata/INDEX" title="Corrected by errata E-056">E-056</a> |
 
 ## Notes
 

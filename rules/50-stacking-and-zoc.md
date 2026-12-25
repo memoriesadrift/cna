@@ -61,8 +61,8 @@ Three kinds of unit ignore stacking in specific places:
   city or village they garrison, and their printed value anywhere else.
 - **Pure AA/flak** units are 0 SP in a major city. Beyond that, one AA unit
   may stack free at any air landing strip and three at any airfield.
-- Units of **0+ CPA** that are currently *not* motorised (their trucks are
-  attached but carrying them) are 0 SP.
+- Units of **0+ CPA** that are *not* at present motorised (no attached
+  trucks are being used to carry them) are 0 SP.
 
 ## Unit equivalents
 
@@ -99,7 +99,7 @@ points one SP per five.
 
 ::: spi 9.25
 
-Companies and batteries printed with SP "?" are too small to count, but no
+Companies and batteries printed with SP "0" are too small to count, but no
 more than five such unattached units may be in one hex on top of whatever
 else is there. There is no such limit in a major city hex. An HQ with nothing
 attached is 0 SP.
@@ -200,7 +200,8 @@ unless a road or track joins the two hexes).
 
 ::: spi 10.22 10.23 10.24 10.25
 
-Entering an enemy ZOC costs no CP, but the unit must stop there and cannot
+A ZOC itself adds no CP cost to entering it (the hex and hexsides are paid for
+as usual, [movement](./40-movement.md)), but the unit must stop there and cannot
 leave until a later movement segment; leaving then costs the break-off price
 ([movement](./40-movement.md)). A unit may never move straight from one
 controlled hex into another, and may never *retreat* into one. The single
