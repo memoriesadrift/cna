@@ -4,11 +4,18 @@ A public, reviewed, searchable edition of the rules of
 *The Campaign for North Africa* (SPI, 1979), covering the Land, Logistics and
 Air Games and the scenarios, written in our own words,
 precise enough to build a rules-enforcing engine from, with SPI's September
-1979 errata folded in and every ambiguity we resolve recorded as a disputable
-ruling.
+1979 errata and the corrections of the July 2021 integrated edition folded in
+(both listed in `data/errata/INDEX.md`), and every ambiguity we resolve recorded
+as a disputable ruling.
+
+This is a fork of [`basmith7/cna`](https://github.com/basmith7/cna), which is
+archived. It adds the 2021 corrections, rulings R-190 to R-197 and the Operation
+Brevity training scenario.
 
 This is sub-project 1 of an open-source, self-hostable digital CNA. No
-engine, server or UI lives here. Design: `docs/designs/2026-09-18-cna-living-rules-design.md`.
+engine, server or UI lives here: the rules engine is
+[`cna-engine`](https://github.com/memoriesadrift/cna-engine), and the browser game
+with a computer opponent is [`cna-app`](https://github.com/memoriesadrift/cna-app). Design: `docs/designs/2026-09-18-cna-living-rules-design.md`.
 
 Agents: read `AGENTS.md` first, for the invariants and gotchas the code doesn't show.
 
